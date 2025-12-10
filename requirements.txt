@@ -1,0 +1,39 @@
+# FastAPI Backend Requirements with Docling
+fastapi
+uvicorn[standard]
+plotly
+openai
+python-multipart
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Docling - Advanced Document Processing (IBM Research)
+docling
+
+
+# Additional dependencies for Docling
+pypdfium2
+python-docx
+openpyxl
+python-pptx
+easyocr # Alternative OCR engine
+pillow
+
+# API calls for validation
+requests
+aiohttp
+
+# Database (optional - using in-memory for prototype)
+sqlalchemy
+psycopg2-binary  # Uncomment for PostgreSQL
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+
+# Performance and aching
+redis
+celery
+intel-openmp
